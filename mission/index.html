@@ -514,7 +514,7 @@ h1{letter-spacing:.01em}
   }
 
   // Currency switch: USD by default (international pricing); ?cur=inr|aed|usd or a tap changes it
-  var PRICES = { INR: '₹48,500', AED: 'AED 1,999', USD: 'US$550' };
+  var PRICES = { INR: '₹48,500', AED: 'AED 2,020', USD: 'US$550' };
   function setCur(c) {
     if (!PRICES[c]) c = 'USD';
     $('fee').textContent = PRICES[c];
