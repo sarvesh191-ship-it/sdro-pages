@@ -1,0 +1,9 @@
+{
+  "name": "sdro-home",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SDRO Space School homepage (static). The build step only copies index.html into build/.",
+  "scripts": {
+    "build": "node -e \"const fs=require('fs');fs.mkdirSync('build',{recursive:true});fs.copyFileSync('index.html','build/index.html')\""
+  }
+}
