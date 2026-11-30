@@ -143,6 +143,9 @@ h1{letter-spacing:.01em}
 .kicker{letter-spacing:.2em}
 .btn{text-transform:uppercase;letter-spacing:.08em;font-size:15px}
 .btn-gold{text-transform:uppercase;letter-spacing:.08em}
+.cur{display:inline-flex;padding:3px;border-radius:999px;background:rgba(245,243,238,.08);border:1px solid rgba(245,243,238,.16)}
+.cur button{min-height:36px;min-width:52px;padding:0 12px;border:0;border-radius:999px;background:transparent;color:var(--soft);font-weight:600;font-size:13px;letter-spacing:.1em;cursor:pointer;transition:background .2s,color .2s}
+.cur button[aria-pressed="true"]{background:var(--gold);color:var(--navy)}
 </style>
 </head>
 <body>
@@ -370,8 +373,13 @@ h1{letter-spacing:.01em}
         </dl>
       </div>
       <div style="flex:1 1 380px;min-width:0;padding:28px;border-radius:20px;background:var(--navy);color:var(--moon);display:flex;flex-direction:column;gap:14px">
-        <div style="font-size:14px;color:var(--soft)">Program fee</div>
-        <div class="serif" style="font-size:52px;line-height:1;color:var(--gold)">US$550</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+          <div style="font-size:14px;color:var(--soft)">Program fee</div>
+          <div class="cur" role="group" aria-label="Show fee in">
+            <button type="button" data-cur="INR" aria-pressed="false">INR</button><button type="button" data-cur="AED" aria-pressed="false">AED</button><button type="button" data-cur="USD" aria-pressed="true">USD</button>
+          </div>
+        </div>
+        <div class="serif" id="fee" style="font-size:52px;line-height:1;color:var(--gold)">US$550</div>
         <div style="font-size:15px;color:var(--soft2)">Payable in 2 parts</div>
         <div id="feeCadet" class="hidden" style="padding:12px 14px;border-radius:12px;background:rgba(201,168,76,.15);color:var(--gold2);font-size:15px"></div>
         <a href="#" class="wa btn-gold pulse" style="font-size:14px;padding:0 16px;text-align:center;line-height:1.3;margin-top:6px">
@@ -504,6 +512,23 @@ h1{letter-spacing:.01em}
       el.textContent = '0'; setTimeout(function () { requestAnimationFrame(step); }, 400);
     });
   }
+
+  // Currency switch: USD by default (international pricing); ?cur=inr|aed|usd or a tap changes it
+  var PRICES = { INR: '₹48,500', AED: 'AED 1,999', USD: 'US$550' };
+  function setCur(c) {
+    if (!PRICES[c]) c = 'USD';
+    $('fee').textContent = PRICES[c];
+    document.querySelectorAll('.cur button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.cur === c); });
+    try { localStorage.setItem('sdro_cur', c); } catch (e) {}
+  }
+  document.querySelectorAll('.cur button').forEach(function (b) { b.addEventListener('click', function () { setCur(b.dataset.cur); }); });
+  (function () {
+    var q = (new URLSearchParams(location.search).get('cur') || '').toUpperCase();
+    if (PRICES[q]) return setCur(q);
+    var saved = null; try { saved = localStorage.getItem('sdro_cur'); } catch (e) {}
+    if (PRICES[saved]) return setCur(saved);
+    setCur('USD');
+  })();
 
   update();
 })();
