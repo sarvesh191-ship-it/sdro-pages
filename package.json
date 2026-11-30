@@ -4,6 +4,6 @@
   "private": true,
   "description": "SDRO Space School homepage (static). The build step only copies index.html into build/.",
   "scripts": {
-    "build": "node -e \"const fs=require('fs');fs.mkdirSync('build',{recursive:true});fs.copyFileSync('index.html','build/index.html')\""
+    "build": "node -e \"const fs=require('fs');fs.mkdirSync('build',{recursive:true});fs.copyFileSync('index.html','build/index.html');fs.writeFileSync('build/asset-manifest.json',JSON.stringify({files:{'index.html':'/index.html'},entrypoints:[]},null,2));fs.writeFileSync('build/robots.txt','User-agent: *\\nAllow: /\\n')\""
   }
 }
