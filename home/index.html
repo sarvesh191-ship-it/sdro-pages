@@ -151,12 +151,23 @@ footer{padding:44px 20px 34px;background:var(--bg2);border-top:1px solid var(--l
 .hero{overflow:hidden}
 .deco{position:absolute;pointer-events:none}
 .deco-const{top:18px;right:-40px;width:520px;opacity:.55}
-.deco-planet{left:46%;top:24px;width:70px}
+.deco-planet{left:47%;top:20px;width:92px;filter:drop-shadow(0 8px 18px rgba(11,21,48,.18))}
+.window{background:linear-gradient(180deg,rgba(7,16,41,.25),rgba(7,16,41,.55) 62%,rgba(7,16,41,.92)),url(space/carina.webp) center 30%/cover,var(--space)}
+.window .art{min-height:200px;align-items:center}
+.sat{position:relative;width:min(100%,330px);height:auto;filter:drop-shadow(0 0 30px rgba(111,211,255,.25))}
+.topic .ti{width:64px;height:64px;border-radius:0;background:none;display:flex;align-items:center;justify-content:center}
+.topic .ti img{max-width:64px;max-height:64px;width:auto;height:auto;filter:drop-shadow(0 6px 10px rgba(11,21,48,.18))}
+.fact .fi{width:150px;height:auto;border:0;background:none;border-radius:0}
+.fact .fi img{width:150px;height:auto;filter:drop-shadow(0 0 18px rgba(111,211,255,.25))}
+.cta{position:relative;overflow:hidden}
+.cta>*{position:relative;z-index:1}
+.cta .earth{position:absolute;z-index:0;left:-90px;bottom:-130px;width:340px;opacity:.9;pointer-events:none}
+.credit{margin-top:8px;font-size:12px;color:var(--ink2)}
 .rocket{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
 .rocket g.fly{animation:fly 7s ease-in 1s infinite}
 /* fact card */
 .fact{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:34px;padding:26px 28px;position:relative;overflow:hidden}
-.fact .fi{flex:none;width:58px;height:58px;border-radius:16px;background:rgba(111,211,255,.12);border:1px solid var(--line-d);display:flex;align-items:center;justify-content:center}
+.fact .fi{flex:none;display:flex;align-items:center;justify-content:center}
 .fact .ft{flex:1 1 300px;min-width:0}
 .fact .fq{font-family:var(--cond);font-weight:600;font-size:clamp(22px,2.6vw,28px);line-height:1.2;letter-spacing:.02em;margin-top:6px}
 .fact .fn{flex:none;display:flex;align-items:center;gap:12px}
@@ -201,7 +212,7 @@ footer{padding:44px 20px 34px;background:var(--bg2);border-top:1px solid var(--l
   .step .n{width:26px;height:26px;font-size:14px}.step .t{font-size:17px}
   .panel{padding:24px}
   .founder{padding:0 22px}.fphoto{flex:1 1 100%;order:0}.fphoto img{max-width:250px;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}.ftext{padding:4px 0 26px}
-  .fact{padding:22px}.deco-const{width:340px;right:-90px;opacity:.4}.deco-planet{display:none}
+  .fact{padding:22px}.fact .fi,.fact .fi img{width:110px}.cta .earth{width:220px;left:auto;right:-70px;bottom:auto;top:-60px;opacity:.75}.deco-const{width:340px;right:-90px;opacity:.4}.deco-planet{display:none}
   .how li{padding:20px}
   .cta{padding:22px}form{padding:20px}
 }
@@ -219,7 +230,7 @@ footer{padding:44px 20px 34px;background:var(--bg2);border-top:1px solid var(--l
     <g fill="#1E4FB8"><circle cx="40" cy="210" r="3"/><circle cx="120" cy="150" r="3.5"/><circle cx="210" cy="175" r="3"/><circle cx="290" cy="90" r="4"/><circle cx="380" cy="120" r="3"/><circle cx="470" cy="40" r="3.5"/><circle cx="240" cy="260" r="2.5"/><circle cx="330" cy="30" r="2.5"/></g>
     <circle cx="160" cy="60" r="110" stroke="rgba(30,79,184,.18)" stroke-dasharray="2 8"/>
   </svg>
-  <svg class="deco deco-planet bob" aria-hidden="true" viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="16" fill="#FF7A1A"/><ellipse cx="40" cy="40" rx="34" ry="9" stroke="#1E4FB8" stroke-width="2.5" transform="rotate(-18 40 40)"/><circle cx="40" cy="40" r="16" fill="url(#pg)" opacity=".5"/><defs><radialGradient id="pg" cx=".3" cy=".3"><stop stop-color="#fff"/><stop offset="1" stop-color="#FF7A1A" stop-opacity="0"/></radialGradient></defs></svg>
+  <img class="deco deco-planet bob" src="space/moon.webp" alt="" aria-hidden="true" width="92" height="92">
   <div class="wrap" style="position:relative">
     <div class="hero-in">
       <div style="flex:999 1 480px;min-width:0">
@@ -249,16 +260,7 @@ footer{padding:44px 20px 34px;background:var(--bg2);border-top:1px solid var(--l
     <g class="shoot"><line x1="0" y1="0" x2="110" y2="0" stroke="url(#sg)" stroke-width="2" stroke-linecap="round"/></g>
   </svg>
         <svg class="rocket" aria-hidden="true" viewBox="0 0 400 360" preserveAspectRatio="xMidYMid slice"><g class="fly"><path d="M-70 3h62" stroke="url(#rt)" stroke-width="5" stroke-linecap="round"/><defs><linearGradient id="rt" x1="-70" x2="-8" y1="0" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#6FD3FF" stop-opacity="0"/><stop offset="1" stop-color="#FF9A4D"/></linearGradient></defs><path d="M-8 0c6-6 18-8 30-3-12 5-24 3-30-3z" fill="#F3F6FC" transform="translate(0 3)"/><path d="M2 -4l-8-6h8zM2 10l-8 6h8z" fill="#FF7A1A"/></g></svg>
-        <div class="art" aria-hidden="true"><svg class="bob" width="220" height="220" viewBox="0 0 300 300" fill="none">
-          <circle cx="150" cy="150" r="132" stroke="rgba(111,211,255,.35)" stroke-dasharray="3 9"/>
-          <circle cx="150" cy="150" r="92" stroke="rgba(150,180,255,.22)"/>
-          <circle cx="150" cy="150" r="50" fill="#1E4FB8"/>
-          <circle cx="150" cy="150" r="50" fill="url(#pl)"/>
-          <defs><radialGradient id="pl" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#6FD3FF" stop-opacity=".55"/><stop offset="1" stop-color="#050A1A" stop-opacity=".55"/></radialGradient></defs>
-          <path d="M108 138c24 9 60 9 84 0M106 162c26 10 62 10 88 0" stroke="rgba(243,246,252,.35)" stroke-width="2"/>
-          <g class="orbit"><circle cx="150" cy="18" r="9" fill="#FF7A1A"/></g>
-          <g class="orbit2"><circle cx="242" cy="150" r="6" fill="#F3F6FC"/></g>
-        </svg></div>
+        <div class="art" aria-hidden="true"><img class="sat bob" src="space/saturn.webp" alt="" width="760" height="286"></div>
         <div>
           <div class="wlabel">Teaching families in</div>
           <div class="flags" aria-label="Countries we teach in"><span class="flag"><i></i>India</span><span class="flag"><i></i>UAE</span><span class="flag"><i></i>Europe</span><span class="flag"><i></i>USA</span><span class="flag"><i></i>Canada</span></div>
@@ -276,15 +278,15 @@ footer{padding:44px 20px 34px;background:var(--bg2);border-top:1px solid var(--l
     <div class="kicker">What children explore</div>
     <h2 class="h2">From our solar system to the <span class="hl">edge of the universe</span></h2>
     <div class="topics">
-      <div class="topic"><div class="ti"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4FB8" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><ellipse cx="12" cy="12" rx="10.5" ry="3.6" transform="rotate(-20 12 12)"/></svg></div><h3>Planets &amp; moons</h3><p>How worlds form, move and differ.</p></div>
-      <div class="topic"><div class="ti"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4FB8" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2.5l2.6 6 6.4.6-4.9 4.2 1.5 6.3L12 16.3l-5.6 3.3 1.5-6.3L3 9.1l6.4-.6z"/></svg></div><h3>Stars &amp; galaxies</h3><p>Life of stars, nebulae and the Milky Way.</p></div>
-      <div class="topic"><div class="ti"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4FB8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2c3 2.5 4.5 6 4.3 11H7.7C7.5 8 9 4.5 12 2z"/><path d="M7.7 13L5 16.5l3.2-.4M16.3 13l2.7 3.5-3.2-.4M10 17l2 4 2-4"/><circle cx="12" cy="8.5" r="1.6"/></svg></div><h3>Rockets &amp; missions</h3><p>How we launch, orbit and explore.</p></div>
-      <div class="topic"><div class="ti"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4FB8" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></div><h3>Earth from space</h3><p>Weather, climate and our planet from orbit.</p></div>
-      <div class="topic"><div class="ti"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4FB8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 12H3v-4h6M15 12h6v4h-6M12 9V5M12 19v-4"/></svg></div><h3>Space technology</h3><p>Satellites, telescopes and robots.</p></div>
-      <div class="topic"><div class="ti"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4FB8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 18l6-3M3.5 9.5l13-5 2 5-13 5zM10 15l2 6M10 15l-2 6"/></svg></div><h3>Sky watching</h3><p>Reading the night sky like an astronomer.</p></div>
+      <div class="topic"><div class="ti"><img src="space/jupiter.webp" alt="" loading="lazy"></div><h3>Planets &amp; moons</h3><p>How worlds form, move and differ.</p></div>
+      <div class="topic"><div class="ti"><img src="space/nebula-dot.webp" alt="" loading="lazy"></div><h3>Stars &amp; galaxies</h3><p>Life of stars, nebulae and the Milky Way.</p></div>
+      <div class="topic"><div class="ti"><img src="space/rocket.webp" alt="" loading="lazy" style="max-height:78px;transform:rotate(30deg)"></div><h3>Rockets &amp; missions</h3><p>How we launch, orbit and explore.</p></div>
+      <div class="topic"><div class="ti"><img src="space/earth.webp" alt="" loading="lazy"></div><h3>Earth from space</h3><p>Weather, climate and our planet from orbit.</p></div>
+      <div class="topic"><div class="ti"><img src="space/iss.webp" alt="" loading="lazy"></div><h3>Space technology</h3><p>Satellites, telescopes and robots.</p></div>
+      <div class="topic"><div class="ti"><img src="space/moon.webp" alt="" loading="lazy"></div><h3>Sky watching</h3><p>Reading the night sky like an astronomer.</p></div>
     </div>
     <div class="fact box-dark" aria-live="polite">
-      <div class="fi" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6FD3FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></div>
+      <div class="fi" aria-hidden="true"><img src="space/saturn.webp" alt="" width="760" height="286" loading="lazy"></div>
       <div class="ft"><div class="kicker">Did you know?</div><div class="fq" id="fact">Saturn is so light for its size that it would float in a giant bathtub of water.</div></div>
       <div class="fn"><span class="cnt" id="factN">1 / 6</span><button type="button" class="btn-ghost" id="factBtn">Next fact <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
     </div>
@@ -374,6 +376,7 @@ footer{padding:44px 20px 34px;background:var(--bg2);border-top:1px solid var(--l
 <!-- FORM -->
 <section class="sec alt" id="enquire" style="padding-top:20px">
   <div class="wrap cta box-dark">
+    <img class="earth" src="space/earth.webp" alt="" aria-hidden="true" width="600" height="600" loading="lazy">
     <div class="side">
       <div class="kicker">For parents</div>
       <div class="big">Looking for space or STEM learning for your child?</div>
@@ -428,7 +431,7 @@ footer{padding:44px 20px 34px;background:var(--bg2);border-top:1px solid var(--l
         </a>
       </div>
     </div>
-    <div class="legal">© <span id="yr">2026</span> SDRO Space School · Live online classes for ages 7–14</div>
+    
   </div>
 </footer>
 
