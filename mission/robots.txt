@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mission.sdro.live/sitemap.xml
