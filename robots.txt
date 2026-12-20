@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /exoplanet/results.php
+Disallow: /exoplanet/save.php
+
+Sitemap: https://sdro.live/sitemap.xml
