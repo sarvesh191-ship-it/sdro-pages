@@ -475,7 +475,7 @@ async function drawCert(){
  x.fillStyle='#fff';x.textAlign='center';x.font='600 17px '+BF;x.letterSpacing='3px';x.fillText('SDRO SPACE SCHOOL',cx,cy-52);
  x.font='700 54px '+BC;x.letterSpacing='1px';x.fillText('EXOPLANET',cx,cy+6);x.fillText('EXPERT',cx,cy+56);
  x.font='600 19px '+BF;x.letterSpacing='4px';x.fillText('★ '+(S.cdate?S.cdate.slice(-4):new Date().getFullYear())+' ★',cx,cy+96);
- x.fillStyle='#8FE6F5';x.font='600 24px '+BF;x.letterSpacing='5px';x.fillText('ONLINE PROGRAM',cx,1040);x.fillText('CERTIFICATE',cx,1078);x.letterSpacing='0px';x.textAlign='left';
+ x.fillStyle='#8FE6F5';x.font='600 24px '+BF;x.letterSpacing='5px';x.fillText('PROGRAM',cx,1040);x.fillText('CERTIFICATE',cx,1078);x.letterSpacing='0px';x.textAlign='left';
  // left content
  const L=130,MW=1120;
  if(iS){const h=74,w=iS.width*h/iS.height;x.drawImage(iS,L,110,w,h);x.fillStyle=NAVY;x.font='600 34px '+BC;x.letterSpacing='6px';x.fillText('SPACE SCHOOL',L+w+18,162);x.letterSpacing='0px'}
@@ -492,7 +492,7 @@ async function drawCert(){
  const sy=1070;if(iG){const h=130,w=iG.width*h/iG.height;x.drawImage(iG,L-6,sy,w,h)}
  x.fillStyle='#C9D2E4';x.fillRect(L,sy+138,460,2);
  x.fillStyle=NAVY;x.font='600 32px '+BF;x.fillText('Sarvesh Bhardwaj',L,sy+182);
- x.fillStyle=MUTED;x.font='400 24px '+BF;x.fillText('Founder, SDRO Space School · Space Science Educator',L,sy+218);
+ x.fillStyle=MUTED;x.font='400 24px '+BF;x.fillText('Program Lead, SDRO Space School',L,sy+218);
  x.fillStyle='#8A93A8';x.font='400 22px '+BF;x.fillText('Certificate ID: '+(S.cid||'')+'   ·   sdro.live/exoplanet',L,1352);
  return c;
 }
