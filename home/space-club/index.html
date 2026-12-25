@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1% Space Club by SDRO · Space learning community for kids aged 6–14</title>
+<meta name="description" content="Weekly space challenges, two live Zoom workshops a month, mission projects, launch updates and space opportunities for children aged 6–14. One membership: ₹299/month. By SDRO Space School.">
+<link rel="canonical" href="https://sdro.live/space-club/">
+<meta name="theme-color" content="#071029">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SDRO Space School">
+<meta property="og:title" content="1% Space Club by SDRO">
+<meta property="og:description" content="Weekly space challenges, two live Zoom workshops a month, mission projects, launch updates and space opportunities for children aged 6–14. One membership: ₹299/month. By SDRO Space School.">
+<meta property="og:url" content="https://sdro.live/space-club/">
+<meta property="og:image" content="https://sdro.live/space-club/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Barlow:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff}
+a{color:var(--blue)}a:hover{color:var(--navy)}
+.dots{background-image:radial-gradient(rgba(30,79,184,.13) 1.4px,transparent 1.6px);background-size:30px 30px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,40px);box-sizing:border-box}
+.kick{font:600 13px/1 Barlow,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--blue);display:flex;align-items:center;gap:10px;margin:0 0 16px}
+.kick::before{content:"\2726";color:var(--cta);font-size:15px}
+.h2{font:700 clamp(34px,4.6vw,56px)/1.02 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.01em;color:var(--navy);margin:0 0 18px}
+.hl{color:var(--blue);background:linear-gradient(transparent 62%,#FFE1CC 62%);padding:0 4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;background:var(--cta);color:#fff;font:700 19px/1 "Barlow Condensed",sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;box-shadow:0 10px 26px rgba(226,86,11,.32);transition:transform .2s,box-shadow .2s}
+.btn:hover{color:#fff;transform:translateY(-2px);box-shadow:0 14px 32px rgba(255,122,26,.45)}
+.card{background:#fff;border:1px solid #DCE4F5;border-radius:22px;padding:26px;box-sizing:border-box;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(7,16,41,.10)}
+.card ul,.list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px}
+.card li,.list li{position:relative;padding-left:20px;font:400 15.5px/1.5 Barlow,sans-serif;color:#3A4560}
+.card li::before,.list li::before{content:"";position:absolute;left:0;top:8px;width:8px;height:8px;border-radius:50%;background:var(--cta)}
+.dark{background:radial-gradient(120% 90% at 85% 0%,#24489c 0%,#0d1a44 50%,var(--navy) 100%);color:#F3F6FC;border-radius:30px;position:relative;overflow:hidden}
+.stars{position:absolute;inset:0;background-image:radial-gradient(1.4px 1.4px at 12% 20%,#fff,transparent),radial-gradient(1px 1px at 30% 70%,#cfe0ff,transparent),radial-gradient(1.6px 1.6px at 58% 32%,#fff,transparent),radial-gradient(1px 1px at 76% 82%,#fff,transparent),radial-gradient(1.2px 1.2px at 90% 14%,#cfe0ff,transparent),radial-gradient(1px 1px at 44% 90%,#fff,transparent),radial-gradient(1.3px 1.3px at 8% 60%,#fff,transparent),radial-gradient(1px 1px at 66% 8%,#fff,transparent);animation:tw 5s ease-in-out infinite alternate;pointer-events:none}
+@keyframes tw{from{opacity:.55}to{opacity:1}}
+@keyframes orbit{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes shoot{0%{transform:translate(0,0) rotate(-28deg);opacity:0}6%{opacity:1}22%{transform:translate(-520px,280px) rotate(-28deg);opacity:0}100%{transform:translate(-520px,280px) rotate(-28deg);opacity:0}}
+@keyframes launch{0%,12%{transform:translateY(0)}55%{transform:translateY(-560px)}55.1%,100%{transform:translateY(-560px);opacity:0}}
+@keyframes flame{from{transform:scaleY(.8);opacity:.75}to{transform:scaleY(1.25);opacity:1}}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes drift{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(10px,-14px) rotate(6deg)}}
+@keyframes flow{to{background-position:40px 0}}@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(47,107,255,.45)}50%{box-shadow:0 0 0 14px rgba(47,107,255,0)}}
+@keyframes sheen{0%,60%{transform:translateX(-120%) skewX(-20deg)}100%{transform:translateX(320%) skewX(-20deg)}}
+.shoot{position:absolute;width:150px;height:2px;border-radius:2px;background:linear-gradient(90deg,#fff,rgba(143,230,245,.0));box-shadow:0 0 8px rgba(255,255,255,.7);animation:shoot 7s ease-in infinite;pointer-events:none}
+.btn{position:relative;overflow:hidden}.btn::after{content:"";position:absolute;top:0;left:0;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);animation:sheen 4.5s ease-in-out infinite;pointer-events:none}
+.card:hover .ic{transform:rotate(-8deg) scale(1.08)}.ic{transition:transform .3s}
+@keyframes floaty{from{transform:translateY(0)}50%{transform:translateY(-8px)}to{transform:translateY(0)}}
+details summary{list-style:none;cursor:pointer}details summary::-webkit-details-marker{display:none}
+details[open] .pm{transform:rotate(45deg)}
+@media (prefers-reduced-motion: reduce){.stars,.orb,.fl,.shoot,.rkt,.rkt *,.spin,.drift,.flowline,.pulse,.btn::after{animation:none!important}.card,.btn,.ic{transition:none}}
+@media (max-width:860px){.hero-g{grid-template-columns:1fr!important}.g4{grid-template-columns:repeat(2,minmax(0,1fr))!important}.g2{grid-template-columns:1fr!important}.tl{grid-template-columns:repeat(2,minmax(0,1fr))!important}.tl-line{display:none}}
+@media (max-width:560px){.g4{grid-template-columns:1fr!important}.tl{grid-template-columns:1fr!important}.topcta span{display:none}}
+</style>
+<style>html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "1% Space Club membership", "description": "Weekly space challenges, two live Zoom workshops a month, mission projects, launch updates and space opportunities for children aged 6–14. One membership: ₹299/month. By SDRO Space School.", "brand": {"@type": "Organization", "name": "SDRO Space School", "url": "https://sdro.live/"}, "image": "https://sdro.live/space-club/img/saturn.webp", "offers": {"@type": "Offer", "price": "299", "priceCurrency": "INR", "url": "https://sdro.live/space-club/", "availability": "https://schema.org/InStock"}}</script>
+</head>
+<body>
+<div style="--blue:#1E4FB8;--cta:#E2560B;--navy:#071029;font-family:Barlow,sans-serif;color:#1A2238;background:#fff;min-height:100vh">
+
+<header style="position:relative;z-index:2;background:rgba(255,255,255,.92);border-bottom:1px solid #E6ECF7">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px">
+    <a href="#top" style="display:flex;align-items:center;gap:12px;text-decoration:none">
+      <span style="position:relative;display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:14px;background:var(--navy);color:#fff;font:700 19px/1 'Barlow Condensed',sans-serif;letter-spacing:.02em;box-shadow:inset 0 0 0 2px rgba(255,122,26,.65)">1%<span class="spin" aria-hidden="true" style="position:absolute;inset:-6px;border-radius:50%;animation:spin 6s linear infinite"><span style="position:absolute;top:-2px;left:50%;width:7px;height:7px;margin-left:-3px;border-radius:50%;background:#FF7A1A;box-shadow:0 0 8px #FF7A1A"></span></span></span>
+      <span style="display:flex;flex-direction:column;gap:3px"><span style="font:700 20px/1 'Barlow Condensed',sans-serif;letter-spacing:.12em;color:var(--navy)">SPACE CLUB</span><span style="font:600 11px/1 Barlow,sans-serif;letter-spacing:.24em;color:var(--blue)">BY SDRO</span></span>
+    </a>
+    <a class="btn topcta" href="https://rzp.io/rzp/XUXopth" rel="noopener" style="min-height:46px;padding:0 20px;box-shadow:none">Join <span>· ₹299/month</span></a>
+  </div>
+</header>
+
+<section id="top" class="dots" style="position:relative;overflow:hidden">
+  <img loading="lazy" class="drift" src="img/moon.webp" alt="" aria-hidden="true" style="position:absolute;left:-40px;bottom:40px;width:110px;opacity:.9;animation:drift 14s ease-in-out infinite">
+  <svg aria-hidden="true" style="position:absolute;right:3%;top:30px;width:90px;height:60px;opacity:.5" viewBox="0 0 90 60" fill="none" stroke="#1E4FB8" stroke-width="1"><path d="M5 50L30 20L55 34L85 8"/><circle cx="5" cy="50" r="2.5" fill="#1E4FB8"/><circle cx="30" cy="20" r="2.5" fill="#1E4FB8"/><circle cx="55" cy="34" r="2.5" fill="#1E4FB8"/><circle cx="85" cy="8" r="3" fill="#FF7A1A" stroke="none"/></svg>
+  <div class="wrap hero-g" style="display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,4vw,56px);align-items:center;padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(48px,6vw,88px)">
+    <div>
+      <p class="kick">Think beyond Earth. Explore beyond limits.</p>
+      <h1 style="font:700 clamp(46px,6.4vw,82px)/.98 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--navy);margin:0 0 22px;letter-spacing:.005em">Your child's curiosity could take them <span class="hl">beyond Earth.</span></h1>
+      <p style="font:400 19px/1.6 Barlow,sans-serif;color:#3A4560;margin:0 0 28px;max-width:560px">Welcome to 1% Space Club — a premium space learning and opportunity community designed to inspire children aged 6–14 through weekly challenges, interactive workshops, space missions, competitions and real-world opportunities.</p>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:18px 24px;margin:0 0 18px">
+        <a class="btn" href="https://rzp.io/rzp/XUXopth" rel="noopener">Join 1% Space Club <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div style="display:flex;align-items:baseline;gap:6px"><span style="font:700 44px/1 'Barlow Condensed',sans-serif;color:var(--navy)">₹299</span><span style="font:500 17px/1 Barlow,sans-serif;color:#5B6580">/month</span></div>
+      </div>
+      <p style="margin:-6px 0 14px;font:400 13px/1.4 Barlow,sans-serif;color:#5B6580">Cancel anytime. You won’t be charged again.</p>
+      <p style="font:500 16px/1.4 Barlow,sans-serif;color:var(--blue);margin:0 0 26px">One membership. A universe of opportunities.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px">
+        <span style="display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:#fff;border:1px solid #DCE4F5;font:500 14px/1 Barlow,sans-serif;color:#1A2238"><span style="width:8px;height:8px;border-radius:50%;background:var(--cta)"></span>Ages 6–14</span>
+        <span style="display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:#fff;border:1px solid #DCE4F5;font:500 14px/1 Barlow,sans-serif;color:#1A2238"><span style="width:8px;height:8px;border-radius:50%;background:var(--cta)"></span>WhatsApp community</span>
+        <span style="display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:#fff;border:1px solid #DCE4F5;font:500 14px/1 Barlow,sans-serif;color:#1A2238"><span style="width:8px;height:8px;border-radius:50%;background:var(--cta)"></span>2 live workshops a month</span>
+      </div>
+    </div>
+
+    <div class="dark" style="aspect-ratio:1/1;max-height:560px;width:100%;box-shadow:0 30px 70px rgba(7,16,41,.28)">
+      <div class="stars"></div>
+      <div class="orb" style="position:absolute;left:50%;top:50%;width:82%;height:82%;margin:-41% 0 0 -41%;border:1.5px dashed rgba(143,230,245,.35);border-radius:50%;animation:orbit 40s linear infinite">
+        <span style="position:absolute;left:50%;top:-9px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#9cc2ff,#2F6BFF);box-shadow:0 0 18px rgba(47,107,255,.8)"></span>
+      </div>
+      <div class="orb" style="position:absolute;left:50%;top:50%;width:58%;height:58%;margin:-29% 0 0 -29%;border:1px solid rgba(255,255,255,.14);border-radius:50%;animation:orbit 22s linear infinite reverse"><span style="position:absolute;left:-5px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:#FFB27A;box-shadow:0 0 12px #FF7A1A"></span></div>
+      <span class="shoot" style="right:6%;top:12%"></span><span class="shoot" style="right:30%;top:4%;animation-delay:3.5s;width:110px"></span>
+      <div class="rkt" aria-hidden="true" style="position:absolute;left:12%;bottom:-70px;width:34px;animation:launch 9s cubic-bezier(.55,0,.75,.4) 1s infinite"><svg viewBox="0 0 34 70" width="34" height="70"><path d="M17 2c8 8 11 18 10 30l-4 10H11L7 32C6 20 9 10 17 2z" fill="#F3F6FC"/><circle cx="17" cy="22" r="4.5" fill="#2F6BFF" stroke="#071029" stroke-width="1.5"/><path d="M7 32l-6 10 9-2zM27 32l6 10-9-2z" fill="#FF7A1A"/></svg><span style="position:absolute;left:11px;top:66px;width:12px;height:26px;border-radius:50% 50% 50% 50%/30% 30% 70% 70%;background:linear-gradient(#FFE08A,#FF7A1A 55%,transparent);transform-origin:top;animation:flame .15s ease-in-out infinite alternate"></span></div>
+      <img src="img/saturn.webp" alt="Saturn" style="position:absolute;left:50%;top:50%;width:68%;transform:translate(-50%,-50%);filter:drop-shadow(0 20px 40px rgba(0,0,0,.5))">
+      <img loading="lazy" src="img/moon.webp" alt="" style="position:absolute;left:7%;bottom:9%;width:15%;opacity:.95">
+      <div class="fl" style="position:absolute;left:6%;top:8%;display:flex;align-items:center;gap:10px;padding:11px 15px;border-radius:16px;background:rgba(255,255,255,.95);color:var(--navy);font:600 14px/1.2 Barlow,sans-serif;box-shadow:0 12px 30px rgba(0,0,0,.25);animation:floaty 6s ease-in-out infinite"><span style="display:inline-flex;width:30px;height:30px;border-radius:10px;background:#FFF1E6;color:#C2540A;align-items:center;justify-content:center"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c3 3 4.5 6.5 4.5 10.5L12 17l-4.5-4.5C7.5 8.5 9 5 12 2z"/><path d="M9 17l-2 4M15 17l2 4"/></svg></span>Launch alert this week</div>
+      <div class="fl" style="position:absolute;right:6%;top:42%;display:flex;align-items:center;gap:10px;padding:11px 15px;border-radius:16px;background:rgba(255,255,255,.95);color:var(--navy);font:600 14px/1.2 Barlow,sans-serif;box-shadow:0 12px 30px rgba(0,0,0,.25);animation:floaty 7s ease-in-out -2s infinite"><span style="display:inline-flex;width:30px;height:30px;border-radius:10px;background:#EAF0FF;color:var(--blue);align-items:center;justify-content:center"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg></span>Live workshop · Sat</div>
+      <div class="fl" style="position:absolute;right:7%;bottom:8%;display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:14px 18px;border-radius:18px;background:var(--cta);color:#fff;box-shadow:0 14px 34px rgba(255,122,26,.45);animation:floaty 6.5s ease-in-out -4s infinite"><span style="font:600 11px/1 Barlow,sans-serif;letter-spacing:.18em">MEMBERSHIP</span><span style="font:700 30px/1 'Barlow Condensed',sans-serif">₹299<span style="font-size:17px">/month</span></span></div>
+    </div>
+  </div>
+</section>
+
+<section style="position:relative;overflow:hidden;padding:clamp(64px,8vw,110px) 0">
+  <img loading="lazy" class="drift" src="img/earth.webp" alt="" aria-hidden="true" style="position:absolute;right:-70px;top:-60px;width:200px;opacity:.85;animation:drift 18s ease-in-out infinite">
+  <div class="wrap g2" style="position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center">
+    <div>
+      <p class="kick">Why 1% Space Club?</p>
+      <h2 class="h2">Ordinary learning introduces concepts. <span class="hl">Extraordinary curiosity</span> explores possibilities.</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;font:400 18px/1.7 Barlow,sans-serif;color:#3A4560">
+      <p style="margin:0">The world of space is evolving rapidly. From India's growing space programme to international space missions, children today have opportunities to explore science, technology, engineering and innovation like never before.</p>
+      <p style="margin:0">But knowing where to start can be difficult for parents.</p>
+      <p style="margin:0"><b style="color:var(--navy)">1% Space Club brings space learning, exciting activities and important opportunities together in one place.</b></p>
+      <p style="margin:0">We help children move beyond watching space videos to actively learning, questioning, creating and participating.</p>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:6px">
+        <span style="padding:8px 14px;border-radius:999px;background:#F1F3F8;color:#6B7591;font:500 14px/1 Barlow,sans-serif;text-decoration:line-through">Watching</span>
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF7A1A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        <span style="padding:8px 14px;border-radius:999px;background:#EAF0FF;color:var(--blue);font:600 14px/1 Barlow,sans-serif">Learning</span>
+        <span style="padding:8px 14px;border-radius:999px;background:#EAF0FF;color:var(--blue);font:600 14px/1 Barlow,sans-serif">Questioning</span>
+        <span style="padding:8px 14px;border-radius:999px;background:#EAF0FF;color:var(--blue);font:600 14px/1 Barlow,sans-serif">Creating</span>
+        <span style="padding:8px 14px;border-radius:999px;background:#EAF0FF;color:var(--blue);font:600 14px/1 Barlow,sans-serif">Participating</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dots" style="background-color:#F4F7FE;padding:clamp(64px,8vw,110px) 0">
+  <div class="wrap">
+    <div style="text-align:center;max-width:760px;margin:0 auto 44px"><p class="kick" style="justify-content:center">Membership benefits</p><h2 class="h2">What does your child <span class="hl">get?</span></h2></div>
+    <div class="g4" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px">
+      
+        <article class="card" style="display:flex;flex-direction:column;gap:14px">
+          <div style="display:flex;align-items:center;justify-content:space-between"><span class="ic" style="display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:16px;background:#EAF0FF;color:#1E4FB8"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h4a2 2 0 1 1 4 0h4v4a2 2 0 1 1 0 4v4h-4a2 2 0 1 0-4 0H4v-4a2 2 0 1 0 0-4z"></path></svg></span><span aria-hidden="true" style="font:700 30px/1 'Barlow Condensed',sans-serif;color:#DCE4F5">01</span></div>
+          <h3 style="font:700 23px/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.02em;color:var(--navy);margin:0">Weekly space challenges</h3>
+          <ul><li>Weekly astronomy worksheets</li><li>Space puzzles and quizzes</li><li>Gamified learning activities</li></ul>
+          
+        </article>
+      
+        <article class="card" style="display:flex;flex-direction:column;gap:14px">
+          <div style="display:flex;align-items:center;justify-content:space-between"><span class="ic" style="display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:16px;background:#FFF1E6;color:#C2540A"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"></path></svg></span><span aria-hidden="true" style="font:700 30px/1 'Barlow Condensed',sans-serif;color:#DCE4F5">02</span></div>
+          <h3 style="font:700 23px/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.02em;color:var(--navy);margin:0">ISRO &amp; global opportunities</h3>
+          <ul><li>Age-appropriate ISRO-related opportunity updates</li><li>NASA, ESA and international student challenges</li><li>Olympiads, hackathons and science competitions</li><li>Eligibility and application guidance</li></ul>
+          
+        </article>
+      
+        <article class="card" style="display:flex;flex-direction:column;gap:14px">
+          <div style="display:flex;align-items:center;justify-content:space-between"><span class="ic" style="display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:16px;background:#E6F8FB;color:#0B7285"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c3 3 4.5 6.5 4.5 10.5L12 17l-4.5-4.5C7.5 8.5 9 5 12 2zM12 9.5v.01M9 17l-2 4M15 17l2 4"></path></svg></span><span aria-hidden="true" style="font:700 30px/1 'Barlow Condensed',sans-serif;color:#DCE4F5">03</span></div>
+          <h3 style="font:700 23px/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.02em;color:var(--navy);margin:0">Rocket launch updates</h3>
+          <ul><li>Upcoming rocket launch calendar</li><li>Mission briefings</li><li>Live launch viewing links</li><li>Public launch-viewing registration and participation opportunities</li></ul>
+          <p style="margin:auto 0 0;font:500 13px/1.45 Barlow,sans-serif;color:#6B7591">Launch viewing subject to availability and official permissions.</p>
+        </article>
+      
+        <article class="card" style="display:flex;flex-direction:column;gap:14px">
+          <div style="display:flex;align-items:center;justify-content:space-between"><span class="ic" style="display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:16px;background:#F1ECFF;color:#5B3FD6"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h13v12H3zM16 10l5-3v10l-5-3"></path></svg></span><span aria-hidden="true" style="font:700 30px/1 'Barlow Condensed',sans-serif;color:#DCE4F5">04</span></div>
+          <h3 style="font:700 23px/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.02em;color:var(--navy);margin:0">Live space workshops</h3>
+          <ul><li>Two interactive live Zoom workshops every month</li><li>Astronomy sessions</li><li>Mission-specific learning sessions</li></ul>
+          
+        </article>
+      
+        <article class="card" style="display:flex;flex-direction:column;gap:14px">
+          <div style="display:flex;align-items:center;justify-content:space-between"><span class="ic" style="display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:16px;background:#EAF0FF;color:#1E4FB8"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"></path></svg></span><span aria-hidden="true" style="font:700 30px/1 'Barlow Condensed',sans-serif;color:#DCE4F5">05</span></div>
+          <h3 style="font:700 23px/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.02em;color:var(--navy);margin:0">Monthly mission projects</h3>
+          <ul><li>Design your own lunar rover</li><li>Build a paper satellite</li><li>Create a Mars habitat</li><li>Design a rocket mission</li></ul>
+          
+        </article>
+      
+        <article class="card" style="display:flex;flex-direction:column;gap:14px">
+          <div style="display:flex;align-items:center;justify-content:space-between"><span class="ic" style="display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:16px;background:#FFF1E6;color:#C2540A"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4M9 15h.01M15 15h.01"></path></svg></span><span aria-hidden="true" style="font:700 30px/1 'Barlow Condensed',sans-serif;color:#DCE4F5">06</span></div>
+          <h3 style="font:700 23px/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.02em;color:var(--navy);margin:0">Space discovery calendar</h3>
+          <ul><li>Meteor showers</li><li>Eclipses</li><li>Planetary conjunctions</li><li>Monthly skywatching guides</li></ul>
+          
+        </article>
+      
+        <article class="card" style="display:flex;flex-direction:column;gap:14px">
+          <div style="display:flex;align-items:center;justify-content:space-between"><span class="ic" style="display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:16px;background:#E6F8FB;color:#0B7285"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H4a3 3 0 0 0 4 4M16 6h4a3 3 0 0 1-4 4M12 13v4M8 21h8M9 17h6"></path></svg></span><span aria-hidden="true" style="font:700 30px/1 'Barlow Condensed',sans-serif;color:#DCE4F5">07</span></div>
+          <h3 style="font:700 23px/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.02em;color:var(--navy);margin:0">National-level space awards</h3>
+          <ul><li>Updates about national-level space awards</li><li>Participation opportunities</li><li>Age-appropriate award and competition information</li></ul>
+          <p style="margin:auto 0 0;font:500 13px/1.45 Barlow,sans-serif;color:#6B7591">Participation subject to eligibility and organiser selection.</p>
+        </article>
+      
+        <article class="card" style="display:flex;flex-direction:column;gap:14px">
+          <div style="display:flex;align-items:center;justify-content:space-between"><span class="ic" style="display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:16px;background:#F1ECFF;color:#5B3FD6"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM15.5 8.5l-2 5-5 2 2-5z"></path></svg></span><span aria-hidden="true" style="font:700 30px/1 'Barlow Condensed',sans-serif;color:#DCE4F5">08</span></div>
+          <h3 style="font:700 23px/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.02em;color:var(--navy);margin:0">Space career exploration</h3>
+          <ul><li>Careers in aerospace</li><li>Astronomy and planetary science</li><li>Space technology</li><li>Future opportunities in the space industry</li></ul>
+          
+        </article>
+      
+    </div>
+  </div>
+</section>
+
+<section id="inside" style="position:relative;overflow:hidden;padding:clamp(64px,8vw,110px) 0">
+  <span class="shoot" style="right:4%;top:40px;background:linear-gradient(90deg,#9DB6F0,rgba(157,182,240,0));box-shadow:none"></span>
+  <div class="wrap">
+    <div style="text-align:center;max-width:780px;margin:0 auto 56px"><p class="kick" style="justify-content:center">See it before you join</p><h2 class="h2">A peek <span class="hl">inside the club</span></h2><p style="margin:0;font:400 18px/1.6 Barlow,sans-serif;color:#3A4560">Here’s what lands in your child’s community every month: worksheets, game-style missions and certificates they’ll be proud to share.</p></div>
+
+    <div class="g2" style="display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center;margin-bottom:clamp(56px,7vw,96px)">
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <span style="align-self:flex-start;padding:7px 12px;border-radius:999px;background:#FFF1E6;color:#C2540A;font:600 12px/1 Barlow,sans-serif;letter-spacing:.16em">WEEKLY WORKSHEETS</span>
+        <h3 style="font:700 clamp(28px,3.2vw,38px)/1.02 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--navy);margin:0">Space worksheets made for their age</h3>
+        <p style="margin:0;font:400 17px/1.65 Barlow,sans-serif;color:#3A4560">Every week brings a fresh, printable worksheet matched to your child’s age group, with puzzles, observations and a challenge to share in the club.</p>
+        <ul class="list" style="margin-top:4px"><li>Age-matched, from Moon phases to rocket science</li><li>XP points and badges for every activity</li><li>Hands-on tasks that get children looking at the real sky</li></ul>
+      </div>
+      <div style="position:relative;height:clamp(360px,44vw,520px)">
+        <div class="drift" style="position:absolute;left:4%;top:2%;width:52%;animation:drift 16s ease-in-out infinite"><div style="position:relative;border-radius:10px;overflow:hidden;box-shadow:0 24px 50px rgba(7,16,41,.22);border:1px solid #DCE4F5;transform:rotate(-5deg)"><span style="position:absolute;top:12px;left:12px;z-index:2;padding:6px 10px;border-radius:999px;background:#071029;color:#fff;font:600 11px/1 Barlow,sans-serif;letter-spacing:.16em">SAMPLE</span><img loading="lazy" src="img/ws-moon.webp" alt="Sample worksheet for ages 6–7: Phases of the Moon" style="display:block;width:100%;height:auto"></div></div>
+        <div class="drift" style="position:absolute;right:2%;top:10%;width:54%;animation:drift 18s ease-in-out -6s infinite"><div style="position:relative;border-radius:10px;overflow:hidden;box-shadow:0 30px 60px rgba(7,16,41,.28);border:1px solid #DCE4F5;transform:rotate(4deg)"><span style="position:absolute;top:12px;left:12px;z-index:2;padding:6px 10px;border-radius:999px;background:#071029;color:#fff;font:600 11px/1 Barlow,sans-serif;letter-spacing:.16em">SAMPLE</span><img loading="lazy" src="img/ws-rocket.webp" alt="Sample worksheet for ages 10–12: Rocket mission lab" style="display:block;width:100%;height:auto"></div></div>
+      </div>
+    </div>
+
+    <div class="g2" style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center;margin-bottom:clamp(56px,7vw,96px)">
+      <div style="position:relative;padding-bottom:14%">
+        <div style="position:relative;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 30px 60px rgba(7,16,41,.18);border:1px solid #DCE4F5">
+          <div style="display:flex;align-items:center;gap:6px;height:34px;padding:0 14px;background:#F4F7FE;border-bottom:1px solid #DCE4F5"><span style="width:10px;height:10px;border-radius:50%;background:#FF7A1A"></span><span style="width:10px;height:10px;border-radius:50%;background:#FFB27A"></span><span style="width:10px;height:10px;border-radius:50%;background:#BFD0F5"></span><span style="margin-left:10px;font:500 12px/1 Barlow,sans-serif;color:#6B7591">Exoplanet Expert · mission map</span></div>
+          <img loading="lazy" src="img/game-map.webp" alt="Exoplanet Expert mission map with badges earned" style="display:block;width:100%;height:auto">
+        </div>
+        <div class="fl" style="position:absolute;right:-2%;bottom:0;width:58%;border-radius:14px;overflow:hidden;box-shadow:0 26px 50px rgba(7,16,41,.3);border:4px solid #fff;animation:floaty 7s ease-in-out infinite"><span style="position:absolute;top:12px;left:12px;z-index:2;padding:6px 10px;border-radius:999px;background:#071029;color:#fff;font:600 11px/1 Barlow,sans-serif;letter-spacing:.16em">SAMPLE</span><img loading="lazy" src="img/game-transit.webp" alt="Transit Hunter mission: catch a planet dimming its star" style="display:block;width:100%;height:auto"></div>
+        <div class="fl" style="position:absolute;left:-2%;bottom:6%;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;background:var(--navy);color:#fff;box-shadow:0 14px 30px rgba(7,16,41,.3);animation:floaty 6s ease-in-out -3s infinite"><span style="font:700 26px/1 'Barlow Condensed',sans-serif;color:#FFB27A">+540</span><span style="font:600 12px/1.2 Barlow,sans-serif;letter-spacing:.12em">XP<br>EARNED</span></div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <span style="align-self:flex-start;padding:7px 12px;border-radius:999px;background:#FFF1E6;color:#C2540A;font:600 12px/1 Barlow,sans-serif;letter-spacing:.16em">GAMIFIED MISSIONS</span>
+        <h3 style="font:700 clamp(28px,3.2vw,38px)/1.02 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--navy);margin:0">Learning that feels like a game</h3>
+        <p style="margin:0;font:400 17px/1.65 Barlow,sans-serif;color:#3A4560">Interactive missions turn big ideas into play. In Exoplanet Expert, children sort worlds, catch planets dimming their stars, design their own planet and climb the ranks.</p>
+        <ul class="list" style="margin-top:4px"><li>Unlock missions one by one</li><li>Earn XP, ranks and badges</li><li>Finish with an expert challenge</li></ul><a href="https://sdro.live/exoplanet/" style="align-self:flex-start;display:inline-flex;align-items:center;gap:8px;margin-top:6px;font:600 16px/1 Barlow,sans-serif;color:var(--blue);text-decoration:none;border-bottom:2px solid #BFD0F5;padding-bottom:4px">Try the Exoplanet Expert mission free →</a>
+      </div>
+    </div>
+
+    <div class="g2" style="display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center">
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <span style="align-self:flex-start;padding:7px 12px;border-radius:999px;background:#FFF1E6;color:#C2540A;font:600 12px/1 Barlow,sans-serif;letter-spacing:.16em">CERTIFICATES &amp; BADGES</span>
+        <h3 style="font:700 clamp(28px,3.2vw,38px)/1.02 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--navy);margin:0">Achievements they can show off</h3>
+        <p style="margin:0;font:400 17px/1.65 Barlow,sans-serif;color:#3A4560">Every challenge earns a badge, and completed missions earn a digital certificate with your child’s name, ready to print or share with family.</p>
+        <ul class="list" style="margin-top:4px"><li>Personalised with your child’s name and score</li><li>A badge for every challenge completed</li><li>Easy to share on WhatsApp and social media</li></ul>
+      </div>
+      <div style="position:relative;padding:4% 2%">
+        <div class="pulse" style="position:absolute;inset:8% 10%;border-radius:40px;background:radial-gradient(circle,rgba(47,107,255,.22),transparent 70%);animation:pulse 5s ease-in-out infinite"></div>
+        <div style="position:relative;border-radius:10px;overflow:hidden;box-shadow:0 34px 70px rgba(7,16,41,.25);border:1px solid #DCE4F5;transform:rotate(-2deg)"><span style="position:absolute;top:12px;left:12px;z-index:2;padding:6px 10px;border-radius:999px;background:#071029;color:#fff;font:600 11px/1 Barlow,sans-serif;letter-spacing:.16em">SAMPLE</span><img loading="lazy" src="img/cert.webp" alt="Sample Exoplanet Expert certificate" style="display:block;width:100%;height:auto"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding:0 0 clamp(64px,8vw,110px)">
+  <div class="wrap">
+    <div class="dark" style="padding:clamp(32px,5vw,64px)">
+      <div class="stars"></div>
+      <span class="shoot" style="right:8%;top:10%;animation-delay:1s"></span><span class="shoot" style="right:40%;top:2%;animation-delay:4.5s"></span>
+      <img loading="lazy" class="spin" src="img/saturn.webp" alt="" aria-hidden="true" style="position:absolute;right:-60px;top:-70px;width:240px;opacity:.35;animation:spin 120s linear infinite">
+      <div style="position:relative;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:36px">
+        <div style="max-width:640px"><p class="kick" style="color:#8FE6F5">Age-specific communities</p><h2 class="h2" style="color:#fff">Every explorer has a different <span style="color:#FFB27A">universe to discover.</span></h2></div>
+        <p style="max-width:380px;margin:0;font:400 17px/1.6 Barlow,sans-serif;color:#C9D3EA">Children learn differently at different ages. That's why 1% Space Club offers four age-specific learning communities.</p>
+      </div>
+      <div class="g4" style="position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px">
+        
+          <article style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:12px">
+            <div style="display:flex;gap:5px"><span style="flex:1;height:5px;border-radius:3px;background:#FF7A1A"></span><span style="flex:1;height:5px;border-radius:3px;background:rgba(255,255,255,.16)"></span><span style="flex:1;height:5px;border-radius:3px;background:rgba(255,255,255,.16)"></span><span style="flex:1;height:5px;border-radius:3px;background:rgba(255,255,255,.16)"></span></div>
+            <span style="font:700 46px/1 'Barlow Condensed',sans-serif;color:#fff">6–7<span style="font-size:20px;color:#8FE6F5"> yrs</span></span>
+            <h3 style="font:700 22px/1.05 'Barlow Condensed',sans-serif;letter-spacing:.06em;color:#FFB27A;margin:0">JUNIOR EXPLORERS</h3>
+            <p style="margin:0;font:400 15.5px/1.55 Barlow,sans-serif;color:#DCE4F5">Discover planets, stars and the Moon through visual learning, space puzzles, colourful worksheets and simple experiments.</p>
+          </article>
+        
+          <article style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:12px">
+            <div style="display:flex;gap:5px"><span style="flex:1;height:5px;border-radius:3px;background:#FF7A1A"></span><span style="flex:1;height:5px;border-radius:3px;background:#FF7A1A"></span><span style="flex:1;height:5px;border-radius:3px;background:rgba(255,255,255,.16)"></span><span style="flex:1;height:5px;border-radius:3px;background:rgba(255,255,255,.16)"></span></div>
+            <span style="font:700 46px/1 'Barlow Condensed',sans-serif;color:#fff">8–9<span style="font-size:20px;color:#8FE6F5"> yrs</span></span>
+            <h3 style="font:700 22px/1.05 'Barlow Condensed',sans-serif;letter-spacing:.06em;color:#FFB27A;margin:0">SPACE EXPLORERS</h3>
+            <p style="margin:0;font:400 15.5px/1.55 Barlow,sans-serif;color:#DCE4F5">Explore astronomy fundamentals, space quizzes, creative challenges and hands-on science activities.</p>
+          </article>
+        
+          <article style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:12px">
+            <div style="display:flex;gap:5px"><span style="flex:1;height:5px;border-radius:3px;background:#FF7A1A"></span><span style="flex:1;height:5px;border-radius:3px;background:#FF7A1A"></span><span style="flex:1;height:5px;border-radius:3px;background:#FF7A1A"></span><span style="flex:1;height:5px;border-radius:3px;background:rgba(255,255,255,.16)"></span></div>
+            <span style="font:700 46px/1 'Barlow Condensed',sans-serif;color:#fff">10–12<span style="font-size:20px;color:#8FE6F5"> yrs</span></span>
+            <h3 style="font:700 22px/1.05 'Barlow Condensed',sans-serif;letter-spacing:.06em;color:#FFB27A;margin:0">YOUNG SPACE SCIENTISTS</h3>
+            <p style="margin:0;font:400 15.5px/1.55 Barlow,sans-serif;color:#DCE4F5">Discover rocket science, satellites, space missions, scientific experiments and competitions.</p>
+          </article>
+        
+          <article style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:12px">
+            <div style="display:flex;gap:5px"><span style="flex:1;height:5px;border-radius:3px;background:#FF7A1A"></span><span style="flex:1;height:5px;border-radius:3px;background:#FF7A1A"></span><span style="flex:1;height:5px;border-radius:3px;background:#FF7A1A"></span><span style="flex:1;height:5px;border-radius:3px;background:#FF7A1A"></span></div>
+            <span style="font:700 46px/1 'Barlow Condensed',sans-serif;color:#fff">13–14<span style="font-size:20px;color:#8FE6F5"> yrs</span></span>
+            <h3 style="font:700 22px/1.05 'Barlow Condensed',sans-serif;letter-spacing:.06em;color:#FFB27A;margin:0">RESEARCH CADETS</h3>
+            <p style="margin:0;font:400 15.5px/1.55 Barlow,sans-serif;color:#DCE4F5">Explore advanced astronomy, space technology, mission design, research challenges and national-level opportunities.</p>
+          </article>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dots" style="background-color:#F4F7FE;padding:clamp(64px,8vw,110px) 0">
+  <div class="wrap">
+    <div style="text-align:center;max-width:760px;margin:0 auto 50px"><p class="kick" style="justify-content:center">Monthly learning experience</p><h2 class="h2">Every month. <span class="hl">Something new</span> to explore.</h2></div>
+    <div style="position:relative">
+      <div class="tl-line flowline" style="position:absolute;left:12.5%;right:12.5%;top:33px;height:3px;background:repeating-linear-gradient(90deg,#9DB6F0 0 14px,transparent 14px 26px);background-size:40px 3px;animation:flow 1.4s linear infinite"></div>
+      <div class="tl" style="position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px">
+        
+          <div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px">
+            <span style="display:inline-flex;align-items:center;justify-content:center;width:68px;height:68px;border-radius:50%;background:#1E4FB8;color:#fff;font:700 26px/1 'Barlow Condensed',sans-serif;box-shadow:0 0 0 8px #F4F7FE">1</span>
+            <div class="card" style="width:100%;padding:22px"><p style="margin:0 0 6px;font:600 12px/1 Barlow,sans-serif;letter-spacing:.2em;color:var(--blue)">WEEK 1</p><p style="margin:0;font:700 21px/1.15 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--navy)">Weekly space challenge</p></div>
+          </div>
+        
+          <div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px">
+            <span style="display:inline-flex;align-items:center;justify-content:center;width:68px;height:68px;border-radius:50%;background:#E2560B;color:#fff;font:700 26px/1 'Barlow Condensed',sans-serif;box-shadow:0 0 0 8px #F4F7FE">2</span>
+            <div class="card" style="width:100%;padding:22px"><p style="margin:0 0 6px;font:600 12px/1 Barlow,sans-serif;letter-spacing:.2em;color:var(--blue)">WEEK 2</p><p style="margin:0;font:700 21px/1.15 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--navy)">Live space workshop</p></div>
+          </div>
+        
+          <div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px">
+            <span style="display:inline-flex;align-items:center;justify-content:center;width:68px;height:68px;border-radius:50%;background:#1E4FB8;color:#fff;font:700 26px/1 'Barlow Condensed',sans-serif;box-shadow:0 0 0 8px #F4F7FE">3</span>
+            <div class="card" style="width:100%;padding:22px"><p style="margin:0 0 6px;font:600 12px/1 Barlow,sans-serif;letter-spacing:.2em;color:var(--blue)">WEEK 3</p><p style="margin:0;font:700 21px/1.15 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--navy)">Monthly mission project &amp; quiz</p></div>
+          </div>
+        
+          <div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px">
+            <span style="display:inline-flex;align-items:center;justify-content:center;width:68px;height:68px;border-radius:50%;background:#E2560B;color:#fff;font:700 26px/1 'Barlow Condensed',sans-serif;box-shadow:0 0 0 8px #F4F7FE">4</span>
+            <div class="card" style="width:100%;padding:22px"><p style="margin:0 0 6px;font:600 12px/1 Barlow,sans-serif;letter-spacing:.2em;color:var(--blue)">WEEK 4</p><p style="margin:0;font:700 21px/1.15 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--navy)">Live space workshop &amp; monthly recap</p></div>
+          </div>
+        
+      </div>
+    </div>
+    <p style="max-width:720px;margin:36px auto 0;text-align:center;font:500 17px/1.6 Barlow,sans-serif;color:#3A4560">Throughout the month, members also receive relevant space opportunity alerts, rocket launch updates and astronomy announcements.</p>
+  </div>
+</section>
+
+<section style="padding:clamp(64px,8vw,110px) 0">
+  <div class="wrap g2" style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,4vw,56px);align-items:start">
+    <div>
+      <p class="kick">Why parents choose us</p>
+      <h2 class="h2">More than a community. <span class="hl">A space learning ecosystem.</span></h2>
+      <div style="display:flex;flex-direction:column;gap:14px;margin-top:26px">
+        
+          <div style="display:flex;align-items:flex-start;gap:14px"><span style="flex:none;display:inline-flex;width:30px;height:30px;border-radius:50%;background:#EAF0FF;color:var(--blue);align-items:center;justify-content:center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><span style="font:500 18px/1.5 Barlow,sans-serif;color:#1A2238;padding-top:3px">Age-appropriate space science learning.</span></div>
+        
+          <div style="display:flex;align-items:flex-start;gap:14px"><span style="flex:none;display:inline-flex;width:30px;height:30px;border-radius:50%;background:#EAF0FF;color:var(--blue);align-items:center;justify-content:center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><span style="font:500 18px/1.5 Barlow,sans-serif;color:#1A2238;padding-top:3px">Structured weekly activities that encourage curiosity.</span></div>
+        
+          <div style="display:flex;align-items:flex-start;gap:14px"><span style="flex:none;display:inline-flex;width:30px;height:30px;border-radius:50%;background:#EAF0FF;color:var(--blue);align-items:center;justify-content:center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><span style="font:500 18px/1.5 Barlow,sans-serif;color:#1A2238;padding-top:3px">Exposure to India&#x27;s and the world&#x27;s space programmes.</span></div>
+        
+          <div style="display:flex;align-items:flex-start;gap:14px"><span style="flex:none;display:inline-flex;width:30px;height:30px;border-radius:50%;background:#EAF0FF;color:var(--blue);align-items:center;justify-content:center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><span style="font:500 18px/1.5 Barlow,sans-serif;color:#1A2238;padding-top:3px">Opportunities to explore competitions and awards.</span></div>
+        
+          <div style="display:flex;align-items:flex-start;gap:14px"><span style="flex:none;display:inline-flex;width:30px;height:30px;border-radius:50%;background:#EAF0FF;color:var(--blue);align-items:center;justify-content:center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><span style="font:500 18px/1.5 Barlow,sans-serif;color:#1A2238;padding-top:3px">Interactive learning beyond traditional classroom education.</span></div>
+        
+          <div style="display:flex;align-items:flex-start;gap:14px"><span style="flex:none;display:inline-flex;width:30px;height:30px;border-radius:50%;background:#EAF0FF;color:var(--blue);align-items:center;justify-content:center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><span style="font:500 18px/1.5 Barlow,sans-serif;color:#1A2238;padding-top:3px">A supportive environment for young science enthusiasts.</span></div>
+        
+      </div>
+    </div>
+    <aside class="dark" style="padding:0">
+      <div class="stars"></div>
+      <span class="shoot" style="right:10%;top:8%;animation-delay:2s"></span>
+      <div style="position:relative;display:flex;justify-content:center;padding-top:26px">
+        <div class="pulse" style="position:absolute;left:50%;bottom:14px;width:250px;height:250px;margin-left:-125px;border-radius:50%;background:radial-gradient(circle,rgba(47,107,255,.55),rgba(47,107,255,.12) 55%,transparent 70%);animation:pulse 4s ease-in-out infinite"></div>
+        <div class="orb" aria-hidden="true" style="position:absolute;left:50%;bottom:30px;width:290px;height:290px;margin-left:-145px;border:1.5px dashed rgba(143,230,245,.35);border-radius:50%;animation:orbit 30s linear infinite"><span style="position:absolute;left:50%;top:-6px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#FF7A1A;box-shadow:0 0 12px #FF7A1A"></span></div>
+        <img loading="lazy" src="img/sarvesh.webp" alt="Sarvesh Bhardwaj" style="position:relative;display:block;width:250px;height:auto;filter:drop-shadow(0 0 18px rgba(111,211,255,.25))">
+      </div>
+      <div style="position:relative;display:flex;flex-direction:column;gap:14px;padding:22px 30px 30px;border-top:1px solid rgba(255,255,255,.12);background:rgba(7,16,41,.35)">
+        <div><p style="margin:0 0 6px;font:600 12px/1 Barlow,sans-serif;letter-spacing:.2em;color:#8FE6F5">CREATED BY SDRO · LED BY</p><p style="margin:0;font:700 30px/1 'Barlow Condensed',sans-serif;letter-spacing:.04em;color:#fff">SARVESH BHARDWAJ</p><p style="margin:6px 0 0;font:500 15px/1.4 Barlow,sans-serif;color:#FFB27A">Space Science Educator · Founder, SDRO Space School</p></div>
+        <p style="margin:0;font:400 15.5px/1.55 Barlow,sans-serif;color:#DCE4F5">SDRO is dedicated to making space science accessible and engaging for young learners. Sarvesh mentors young scientists in India, UAE, Europe, USA and Canada.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span style="padding:7px 12px;border-radius:999px;background:rgba(150,180,255,.12);border:1px solid rgba(255,255,255,.16);font:500 13px/1 Barlow,sans-serif;color:#F3F6FC">Gold Medalist, Space Science</span>
+          <span style="padding:7px 12px;border-radius:999px;background:rgba(150,180,255,.12);border:1px solid rgba(255,255,255,.16);font:500 13px/1 Barlow,sans-serif;color:#F3F6FC">ISRO Registered Space Tutor</span>
+          <span style="padding:7px 12px;border-radius:999px;background:rgba(150,180,255,.12);border:1px solid rgba(255,255,255,.16);font:500 13px/1 Barlow,sans-serif;color:#F3F6FC">NASA Citizen Science Mentor</span>
+          <span style="padding:7px 12px;border-radius:999px;background:rgba(150,180,255,.12);border:1px solid rgba(255,255,255,.16);font:500 13px/1 Barlow,sans-serif;color:#F3F6FC">The Planetary Society, USA</span>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding-top:4px;font:400 14px/1.4 Barlow,sans-serif;color:#C9D3EA"><span><b style="font:700 22px/1 'Barlow Condensed',sans-serif;color:#FFB27A">2019</b> teaching since</span><span>Featured in <b style="font-weight:600;color:#fff">Times of India · NDTV · Hindustan Times</b></span></div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section id="pricing" class="dots" style="background-color:#F4F7FE;padding:clamp(64px,8vw,110px) 0">
+  <div class="wrap">
+    <div style="text-align:center;max-width:760px;margin:0 auto 44px"><p class="kick" style="justify-content:center">Membership</p><h2 class="h2">One plan. <span class="hl">Everything included.</span></h2></div>
+    <div class="g2" style="display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:22px;align-items:stretch;max-width:1040px;margin:0 auto">
+      <div class="dark" style="padding:clamp(28px,4vw,44px);box-shadow:0 30px 70px rgba(7,16,41,.25)">
+        <div class="stars"></div>
+        <span class="shoot" style="right:12%;top:6%;animation-delay:2.5s"></span>
+        <div style="position:relative">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px"><span style="font:700 30px/1 'Barlow Condensed',sans-serif;letter-spacing:.08em;color:#fff">1% SPACE CLUB</span><span style="padding:7px 12px;border-radius:999px;background:rgba(255,122,26,.18);color:#FFB27A;font:600 12px/1 Barlow,sans-serif;letter-spacing:.16em">MONTHLY</span></div>
+          <div style="display:flex;align-items:baseline;gap:8px;margin:14px 0 24px"><span style="font:700 76px/1 'Barlow Condensed',sans-serif;color:#fff">₹299</span><span style="font:500 20px/1 Barlow,sans-serif;color:#C9D3EA">/month</span></div>
+          <ul class="list" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px 22px;margin-bottom:30px">
+            <li style="color:#E6ECF7">Access to your age-specific community</li><li style="color:#E6ECF7">Weekly worksheets and challenges</li><li style="color:#E6ECF7">ISRO and international opportunity updates</li><li style="color:#E6ECF7">Rocket launch updates</li><li style="color:#E6ECF7">Two live Zoom workshops every month</li><li style="color:#E6ECF7">Monthly space mission projects</li><li style="color:#E6ECF7">Astronomy discovery calendar</li><li style="color:#E6ECF7">National-Level Space Awards opportunities</li><li style="color:#E6ECF7">Digital achievement certificates and badges</li><li style="color:#E6ECF7">Space career exploration</li>
+          </ul>
+          <a class="btn" href="https://rzp.io/rzp/XUXopth" rel="noopener" style="width:100%;box-sizing:border-box">Join 1% Space Club</a>
+          <p style="margin:12px 0 0;text-align:center;font:400 13px/1.4 Barlow,sans-serif;color:#C9D3EA">Cancel anytime. You won’t be charged again.</p>
+        </div>
+      </div>
+      <div class="card" style="display:flex;flex-direction:column;gap:20px;padding:clamp(26px,3vw,36px)">
+        <h3 style="font:700 26px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--navy);margin:0">How joining works</h3>
+        
+          <div style="display:flex;gap:14px;align-items:flex-start"><span style="flex:none;display:inline-flex;width:38px;height:38px;border-radius:12px;background:#EAF0FF;color:var(--blue);align-items:center;justify-content:center;font:700 19px/1 'Barlow Condensed',sans-serif">1</span><div><p style="margin:0 0 3px;font:600 17px/1.3 Barlow,sans-serif;color:var(--navy)">Join for ₹299/month</p><p style="margin:0;font:400 15px/1.5 Barlow,sans-serif;color:#5B6580">Tap Join 1% Space Club and complete the secure payment.</p></div></div>
+        
+          <div style="display:flex;gap:14px;align-items:flex-start"><span style="flex:none;display:inline-flex;width:38px;height:38px;border-radius:12px;background:#EAF0FF;color:var(--blue);align-items:center;justify-content:center;font:700 19px/1 'Barlow Condensed',sans-serif">2</span><div><p style="margin:0 0 3px;font:600 17px/1.3 Barlow,sans-serif;color:var(--navy)">Add your child&#x27;s details</p><p style="margin:0;font:400 15px/1.5 Barlow,sans-serif;color:#5B6580">Share your child&#x27;s name and age, and your contact details.</p></div></div>
+        
+          <div style="display:flex;gap:14px;align-items:flex-start"><span style="flex:none;display:inline-flex;width:38px;height:38px;border-radius:12px;background:#EAF0FF;color:var(--blue);align-items:center;justify-content:center;font:700 19px/1 'Barlow Condensed',sans-serif">3</span><div><p style="margin:0 0 3px;font:600 17px/1.3 Barlow,sans-serif;color:var(--navy)">We place your child</p><p style="margin:0;font:400 15px/1.5 Barlow,sans-serif;color:#5B6580">Your child joins the community for their age group.</p></div></div>
+        
+          <div style="display:flex;gap:14px;align-items:flex-start"><span style="flex:none;display:inline-flex;width:38px;height:38px;border-radius:12px;background:#EAF0FF;color:var(--blue);align-items:center;justify-content:center;font:700 19px/1 'Barlow Condensed',sans-serif">4</span><div><p style="margin:0 0 3px;font:600 17px/1.3 Barlow,sans-serif;color:var(--navy)">Get your WhatsApp invite</p><p style="margin:0;font:400 15px/1.5 Barlow,sans-serif;color:#5B6580">Receive onboarding instructions for the WhatsApp community.</p></div></div>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding:clamp(64px,8vw,110px) 0">
+  <div class="wrap" style="max-width:880px">
+    <div style="text-align:center;margin:0 auto 36px"><p class="kick" style="justify-content:center">FAQ</p><h2 class="h2">Questions from <span class="hl">parents</span></h2></div>
+    <div style="display:flex;flex-direction:column;gap:12px">
+      
+        <details style="background:#fff;border:1px solid #DCE4F5;border-radius:18px;padding:0 22px">
+          <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;font:600 18px/1.35 Barlow,sans-serif;color:var(--navy)">Who can join 1% Space Club?<span class="pm" style="flex:none;display:inline-flex;width:32px;height:32px;border-radius:50%;background:#EAF0FF;color:var(--blue);align-items:center;justify-content:center;transition:transform .2s"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p style="margin:0 0 20px;font:400 16.5px/1.65 Barlow,sans-serif;color:#3A4560">Children aged 6–14 who are curious about space, wherever they live. A parent signs up, and your child is placed in the community for their age: Junior Explorers (6–7), Space Explorers (8–9), Young Space Scientists (10–12) or Research Cadets (13–14).</p>
+        </details>
+      
+        <details style="background:#fff;border:1px solid #DCE4F5;border-radius:18px;padding:0 22px">
+          <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;font:600 18px/1.35 Barlow,sans-serif;color:var(--navy)">Does my child need prior knowledge of space science?<span class="pm" style="flex:none;display:inline-flex;width:32px;height:32px;border-radius:50%;background:#EAF0FF;color:var(--blue);align-items:center;justify-content:center;transition:transform .2s"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p style="margin:0 0 20px;font:400 16.5px/1.65 Barlow,sans-serif;color:#3A4560">Not at all. Activities are designed for each age group and start from the basics. Curiosity is the only requirement.</p>
+        </details>
+      
+        <details style="background:#fff;border:1px solid #DCE4F5;border-radius:18px;padding:0 22px">
+          <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;font:600 18px/1.35 Barlow,sans-serif;color:var(--navy)">How will my child receive updates?<span class="pm" style="flex:none;display:inline-flex;width:32px;height:32px;border-radius:50%;background:#EAF0FF;color:var(--blue);align-items:center;justify-content:center;transition:transform .2s"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p style="margin:0 0 20px;font:400 16.5px/1.65 Barlow,sans-serif;color:#3A4560">Through a WhatsApp community for your child’s age group. Worksheets, challenges, launch updates, opportunity alerts and workshop links are shared there, so you can do them together with your child.</p>
+        </details>
+      
+        <details style="background:#fff;border:1px solid #DCE4F5;border-radius:18px;padding:0 22px">
+          <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;font:600 18px/1.35 Barlow,sans-serif;color:var(--navy)">Are workshops conducted live?<span class="pm" style="flex:none;display:inline-flex;width:32px;height:32px;border-radius:50%;background:#EAF0FF;color:var(--blue);align-items:center;justify-content:center;transition:transform .2s"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p style="margin:0 0 20px;font:400 16.5px/1.65 Barlow,sans-serif;color:#3A4560">Yes. Members get two interactive live workshops on Zoom every month, where children can ask questions and take part.</p>
+        </details>
+      
+        <details style="background:#fff;border:1px solid #DCE4F5;border-radius:18px;padding:0 22px">
+          <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;font:600 18px/1.35 Barlow,sans-serif;color:var(--navy)">Will my child get opportunities to participate in ISRO programmes?<span class="pm" style="flex:none;display:inline-flex;width:32px;height:32px;border-radius:50%;background:#EAF0FF;color:var(--blue);align-items:center;justify-content:center;transition:transform .2s"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p style="margin:0 0 20px;font:400 16.5px/1.65 Barlow,sans-serif;color:#3A4560">We share age-appropriate updates about ISRO-related and international programmes open to students, along with eligibility and how to apply. Selection is decided by each programme’s organisers, so membership does not guarantee participation. We help you find and prepare for these opportunities; we don’t run the programmes ourselves.</p>
+        </details>
+      
+        <details style="background:#fff;border:1px solid #DCE4F5;border-radius:18px;padding:0 22px">
+          <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;font:600 18px/1.35 Barlow,sans-serif;color:var(--navy)">Will my child receive certificates?<span class="pm" style="flex:none;display:inline-flex;width:32px;height:32px;border-radius:50%;background:#EAF0FF;color:var(--blue);align-items:center;justify-content:center;transition:transform .2s"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p style="margin:0 0 20px;font:400 16.5px/1.65 Barlow,sans-serif;color:#3A4560">Yes. Children earn digital achievement certificates and challenge badges as they complete activities and challenges.</p>
+        </details>
+      
+        <details style="background:#fff;border:1px solid #DCE4F5;border-radius:18px;padding:0 22px">
+          <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;font:600 18px/1.35 Barlow,sans-serif;color:var(--navy)">Can I enrol two children?<span class="pm" style="flex:none;display:inline-flex;width:32px;height:32px;border-radius:50%;background:#EAF0FF;color:var(--blue);align-items:center;justify-content:center;transition:transform .2s"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p style="margin:0 0 20px;font:400 16.5px/1.65 Barlow,sans-serif;color:#3A4560">Yes. Each child joins the community for their own age group, with a separate membership of ₹299/month per child.</p>
+        </details>
+      
+    </div>
+    <p style="margin:22px 0 0;text-align:center;font:500 14px/1.5 Barlow,sans-serif;color:#6B7591">Official opportunities, awards and launch-viewing access are subject to eligibility, organiser rules and availability.</p>
+  </div>
+</section>
+
+<section style="padding:0 0 clamp(64px,8vw,100px)">
+  <div class="wrap">
+    <div class="dark" style="padding:clamp(40px,6vw,80px) clamp(24px,5vw,64px);text-align:center">
+      <div class="stars"></div>
+      <img loading="lazy" class="spin" src="img/earth.webp" alt="" aria-hidden="true" style="position:absolute;right:-90px;bottom:-120px;width:340px;opacity:.6;animation:spin 90s linear infinite">
+      <img loading="lazy" class="drift" src="img/moon.webp" alt="" aria-hidden="true" style="position:absolute;left:6%;top:14%;width:70px;opacity:.85;animation:drift 12s ease-in-out infinite">
+      <span class="shoot" style="right:20%;top:8%"></span><span class="shoot" style="left:30%;top:4%;animation-delay:3s"></span>
+      <div style="position:relative;display:flex;flex-direction:column;align-items:center;gap:18px">
+        <h2 class="h2" style="color:#fff;max-width:760px;margin:0">The universe is waiting. <span style="color:#FFB27A">Is your child ready?</span></h2>
+        <p style="margin:0;max-width:600px;font:400 18px/1.6 Barlow,sans-serif;color:#C9D3EA">Give your child an opportunity to discover, learn, question and explore the fascinating world of space.</p>
+        <div style="display:flex;align-items:center;gap:16px;margin:8px 0"><span style="font:700 26px/1 'Barlow Condensed',sans-serif;letter-spacing:.1em;color:#fff">1% SPACE CLUB</span><span style="width:1px;height:28px;background:rgba(255,255,255,.3)"></span><span style="font:700 34px/1 'Barlow Condensed',sans-serif;color:#fff">₹299<span style="font-size:18px;color:#C9D3EA">/month</span></span></div>
+        <a class="btn" href="https://rzp.io/rzp/XUXopth" rel="noopener">Become a member today</a>
+        <p style="margin:-4px 0 0;font:400 13px/1.4 Barlow,sans-serif;color:#C9D3EA">Cancel anytime. You won’t be charged again.</p>
+        <p style="margin:6px 0 0;font:500 13px/1 Barlow,sans-serif;letter-spacing:.18em;color:#8FE6F5">POWERED BY SDRO SPACE SCHOOL</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer style="border-top:1px solid #E6ECF7;padding:28px 0 36px">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;font:500 14px/1.5 Barlow,sans-serif;color:#6B7591">
+    <span>© 2026 1% Space Club · An initiative by SDRO Space School · <a href="mailto:hello@sdro.live">hello@sdro.live</a></span>
+    <span style="display:flex;flex-wrap:wrap;gap:18px"><a href="https://sdro.live/privacy/">Privacy Policy</a><a href="https://sdro.live/terms/">Terms &amp; Conditions</a><a href="https://sdro.live/refund-policy/">Refund Policy</a></span>
+  </div>
+  <p class="wrap" style="margin:10px auto 0;font:400 12px/1.5 Barlow,sans-serif;color:#8A93A8">Images belong to their respective organisations.</p>
+</footer>
+</div>
+</body>
+</html>

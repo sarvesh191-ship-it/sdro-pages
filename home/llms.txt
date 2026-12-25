@@ -13,6 +13,10 @@
 - [Space Foundation Program](https://mission.sdro.live/): 20-week live mentorship for ages 7–14; 40 sessions of 45 minutes, twice a week; groups of 3–5; children contribute observations to NASA citizen science projects and write their own research; includes assessment and an SDRO certificate. Fee US$550, payable in 2 parts.
 - [All programs](https://sdro.live/programs/)
 
+## Membership
+
+- [1% Space Club](https://sdro.live/space-club/): monthly space learning community for ages 6–14 on WhatsApp, with weekly challenges, two live Zoom workshops a month, mission projects and opportunity updates. ₹299/month.
+
 ## Free activities
 
 - [Exoplanet Expert challenge](https://sdro.live/exoplanet/): free interactive game with five missions on how astronomers find planets around other stars, ending with a quiz and an SDRO certificate.
